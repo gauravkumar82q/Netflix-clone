@@ -1,0 +1,50 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import {createUserWithEmailAndPassword, getAuth, signInWithEmailAndPassword, signOut} from 'firebase/auth'
+import { addDoc, collection, getFirestore } from "firebase/firestore";
+import { toast } from "react-toastify";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAmO6eFo7Ad6Hz7Ufqh6oSyHnnQ8LwD32s",
+  authDomain: "netflix-clone-96478.firebaseapp.com",
+  projectId: "netflix-clone-96478",
+  storageBucket: "netflix-clone-96478.firebasestorage.app",
+  messagingSenderId: "1029465928360",
+  appId: "1:1029465928360:web:009500778d0b9b0ffc089d"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app)
+const db = getFirestore(app)
+const signup = async(name,email,password)=>{
+    try{
+        await createUserWithEmailAndPassword(auth,email,password);
+        const user = res.user;
+        await addDoc(collection(db,'user'),{
+            uid:user.uid,
+            name,
+            authProvider:"local",
+            email,
+        })
+    }catch(error){
+        console.log(error);
+         toast.error(error.code.split('/')[1].split('-').join(" "))
+
+    }
+
+}
+const login = async(email,password)=>{
+    try{
+        signInWithEmailAndPassword(auth,email,password)
+    }
+    catch(error){
+        console.log(error);
+       toast.error(error.code.split('/')[1].split('-').join(" "))
+
+    }
+}
+const logout = () =>{
+    signOut(auth);
+}
+export {auth,db,login,signup,logout}
