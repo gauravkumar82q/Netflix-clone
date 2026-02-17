@@ -8,8 +8,8 @@ import {login,signup} from "../../firebase"
 const Login = () => {
   const [signState,SetsignState] = useState('Sign In')
   const [name,setName]=useState('')
-  const [email,setEmail]=useState('')
-  const [password,setPassword]=useState('')
+  const [email,setEmail]=useState('gaurav@demo.in')
+  const [password,setPassword]=useState('Sac@1198')
   const [ loading,setloading]=useState(false)
   const user_auth = async (event)=>{
     event.preventDefault()
@@ -24,10 +24,10 @@ const Login = () => {
   }
   return (
     loading?<div className="login-spinner">
-      <img src="/public/netflix_spinner.gif" alt="" />
+      <img src="/netflix_spinner.gif" alt="" />
     </div>:
     <div className='login'>
-      <img src="/public/logo.png" className='login-logo' alt="" />
+      <img src="/logo.png" className='login-logo' alt="" />
       <div className="login-form">
         <h1>{signState}</h1>
         <form >
@@ -48,10 +48,10 @@ const Login = () => {
         </form>
         <div className="form-switch">
          {signState === 'Sign In' ?
-    <p>New to Netflix? <span onClick={() => {SetsignState("Sign Up")}}>Sign Up Now</span></p>
-    :
-    <p>Already have an account? <span onClick={() => {SetsignState("Sign In")}}>Sign In Now</span></p>
-}
+      <p>New to ANIMESHOW? <span onClick={() => {SetsignState("Sign Up")}}>Sign Up Now</span></p>
+      :
+      <p>Already have an account? <span onClick={() => {SetsignState("Sign In")}}>Sign In Now</span></p>
+    }
           
           
         </div>
