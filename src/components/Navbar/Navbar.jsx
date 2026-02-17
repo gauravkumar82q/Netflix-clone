@@ -28,7 +28,7 @@ const Navbar = () => {
   return (
     <div ref={navRef} className='navbar'>
       <div className="navbar-left">
-        <img src="/logo.png" alt="logo" />
+        <img src="/logo.png" alt="ANIMESHOW" />
         <ul>
           <li>Home</li>
           <li>Tv Shows</li>
@@ -46,7 +46,7 @@ const Navbar = () => {
           <img src="/profile_img.png" alt="profile" className='profile' />
           <img src="/caret_icon.svg" alt="caret" />
           <div className="dropdown">
-            <p onClick={() => { logout() }}>Sign Out from Netflix</p>
+            <p onClick={() => { logout() }}>Sign Out from ANIMESHOW</p>
           </div>
         </div>
       </div>

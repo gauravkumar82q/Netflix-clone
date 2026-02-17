@@ -31,7 +31,7 @@ const TitleCard = ({title,category}) => {
   return (
     <div className='titlecard'>
       <br />
-      <h2>{title?title:"Popular on Netflix"}</h2>
+      <h2>{title?title:"Popular on ANIMESHOW"}</h2>
       <br />
       <div className="card_list" ref={cardsRef}>
         {ApiData.map((card,index)=>{

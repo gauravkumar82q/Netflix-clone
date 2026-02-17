@@ -6,9 +6,9 @@ import { toast } from "react-toastify";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAmO6eFo7Ad6Hz7Ufqh6oSyHnnQ8LwD32s",
-  authDomain: "netflix-clone-96478.firebaseapp.com",
-  projectId: "netflix-clone-96478",
-  storageBucket: "netflix-clone-96478.firebasestorage.app",
+    authDomain: "animeshow-96478.firebaseapp.com",
+    projectId: "animeshow-96478",
+    storageBucket: "animeshow-96478.firebasestorage.app",
   messagingSenderId: "1029465928360",
   appId: "1:1029465928360:web:009500778d0b9b0ffc089d"
 };

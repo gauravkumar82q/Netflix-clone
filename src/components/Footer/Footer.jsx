@@ -25,7 +25,7 @@ const Footer = () => {
         <li>Contact Us</li>
       </ul>
       <p className='copyright-text'>
-        © 1997-2023 Netflix, Inc.
+        © 1997-2023 ANIMESHOW, Inc.
 
       </p>
 
